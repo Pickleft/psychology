@@ -1,125 +1,164 @@
 # C7 - PERFORMANCE MANAGEMENT
-### Learning Objectives
 
+### Learning Objectives
 * Understand the role of performance management in organization strategy.
 * Understand and critically evaluate the process of performance measurement and management.
 * Critically evaluate goal-setting theory and understand the conditions for positive performance.
 * Understand the importance of feedback in performance management.
 * Understand integrative and organizational perspectives on performance management practice.
 
-* * *
-
-# 1. INTRODUCING PERFORMANCE MANAGEMENT AND STRATEGY
-
-*   **Performance Management (PM)** *(Aguinis, 2009; DeNisi & Murphy, 2017)*: a **continuous process** of identifying, measuring, and developing individual and team performance while aligning it with **organizational strategy**, encompassing appraisal, goal-setting, feedback, training, and reward systems.
-*   **Appraisal vs. Performance Management**: *performance appraisal* (measurement) is only one episodic component describing past performance; *performance management* is an ongoing cycle adding developmental interventions to direct and improve future performance.
-*   **Murphy & DeNisi (2008) Performance Management Model (Figure 7.1)**:
-    `Business & Organizational Strategy and Goals` $\rightarrow$ `Individual Objectives` $\rightarrow$ `Required Performance Standard` *(compared against `Performance Measurement`)* $\rightarrow$ `Performance Gap` $\rightarrow$ `Feedback` + `Performance Management Interventions` $\rightarrow$ feeds back into updated objectives for the next cycle.
-*   **Three core WOP processes**: (1) performance goal-setting, (2) performance measurement, and (3) performance feedback.
+### Hard Words Decoded (Quick Reference)
+* **Proxy measure**: An indirect stand-in number used when you cannot measure real performance directly (e.g. counting sick days instead of measuring work quality).
+* **Contamination (in measurement)**: When outside luck or obstacles you *cannot* control pollute your performance score (e.g. a salesperson's numbers dropping because of a recession).
+* **Horizontal vs. Vertical integration**: **Horizontal** = HR practices lining up with *each other* (hiring, training, and appraisal all measure the same skills); **Vertical** = individual work lining up with *top company strategy*.
+* **Upward leniency skew**: Managers' habit of giving almost everyone high ratings ("above average") to avoid awkward conversations.
+* **Measurement equivalence**: Proof that two different groups (e.g. bosses vs. co-workers) understand a survey question in the exact same way.
+* **Situation strength**: How tightly rules and supervision control your behaviour at work (strong = rigid script; weak = lots of freedom).
 
 * * *
 
-# 2. GOAL-SETTING AND CONDITIONS FOR POSITIVE PERFORMANCE CHANGE
+# 1. WHAT IS PERFORMANCE MANAGEMENT?
 
-### 2.1 Goal-setting in performance management
+* **Performance Management (PM)** *(Aguinis, 2009; DeNisi & Murphy, 2017)*: An **ongoing, continuous cycle** of identifying, measuring, and developing employee/team performance while keeping it aligned with **organizational strategy**.
+* **Appraisal vs. Performance Management (classic exam distinction!)**:
+  * *Performance appraisal* = looking **backward** once a year to score past performance.
+  * *Performance management* = a **year-round system** adding goal-setting, coaching, training, and rewards to improve **future** performance.
 
-*(Core Locke & Latham goal features, four mechanisms [direction, effort, persistence, strategies], moderators [commitment, feedback, task complexity], and LGO/PGO definitions are covered in C4; PM-specific applications below.)*
+```text
+MURPHY & DeNISI (2008) PERFORMANCE MANAGEMENT CYCLE (Figure 7.1):
 
-*   **Strategic alignment & ability balance**: goals translate broad corporate strategy into measurable unit/individual targets, blending **outcome/results** with **behavioural** goals (including **proximal** short-term goals). Difficult goals raise performance only if employees hold the requisite **abilities/competencies**, requiring PM to pair goal-setting with skill development (Locke & Latham, 1990, 2002).
-*   **Participative goal-setting & leadership**: while participative goal-setting shows mixed direct performance gains, it consistently improves **perceived fairness**; inspirational leadership also strengthens goal importance and commitment.
-*   **Overcoming trait goal orientation on complex tasks**: **Seijts & Latham (2001)** showed that setting **challenging learning goals** yields equally strong performance for both LGO and PGO individuals; for complex tasks, PM should pair learning goals with performance goals.
+[Organizational Strategy] ---> [Individual Objectives] ---> [Required Performance Standard]
+          ^                                                              |
+          |                                                    (Compare against...)
+          |                                                              |
+ [Next Cycle Goals] <--- [Coaching / Training / Rewards] <--- [Performance Gap] <--- [Performance Measurement]
+                                     + [Feedback]
+```
 
-### 2.2 Conditions for positive performance change
+* Three core psychology pillars of PM: **(1) Goal-setting**, **(2) Performance measurement**, and **(3) Feedback**.
 
-*   **Situation strength & TAT limitation** *(building on TAT, see C2; Tett & Burnett, 2003; Judge & Zapata, 2015)*: **strong situations** suppress individual differences via tight behavioural controls, whereas **weak situations** grant autonomy and yield wider performance variance. However, TAT implies performance depends on fixed trait-job match, offering little scope for **development and change**.
-*   **Active adjustment routes** *(building on Theory of Work Adjustment, see C2; Dawis & Lofquist, 1984; Woods et al., 2019)*: when KSAOs **misfit** job demands, positive performance change occurs through two active routes:
-    1.  **Change the job**: e.g. **job crafting** (Rudolph et al., 2017; see C4) to align demands with capabilities.
-    2.  **Develop oneself**: acquiring KSAOs through training, coaching, and learning.
-*   *Implication*: positive performance change requires combining evaluation with **job redesign** or **targeted development**.
+* * *
+
+# 2. GOAL-SETTING IN PM & CONDITIONS FOR POSITIVE CHANGE
+
+*(Basic Locke & Latham goal features, 4 mechanisms, moderators, HPC, and LGO/PGO definitions are covered in C4; below are the PM-specific extensions.)*
+
+### 2.1 PM-Specific Goal-Setting Insights
+* **Cascading strategy & matching ability**: PM translates top business strategy into measurable unit and individual targets (blending **results** with **behavioural** goals, plus short-term **proximal** goals). Tough goals only lift performance if staff actually have the **skills/abilities** needed, so PM must pair goals with training (Locke & Latham, 1990, 2002).
+* **Participative goal-setting**: Letting employees help set their own goals shows mixed direct gains on raw output, **but consistently makes the system feel fairer**, while inspirational leaders boost commitment.
+* **Complex tasks (Seijts & Latham, 2001)**: Setting **challenging learning goals** (e.g. *"find 4 new ways to streamline billing"*) helps both LGO and PGO employees perform equally well on complex tasks; PM should combine learning goals with outcome targets.
+
+### 2.2 Conditions for Positive Performance Change
+* **Situation Strength & TAT Limitation** *(building on Trait Activation Theory in C2; Tett & Burnett, 2003; Judge & Zapata, 2015)*:
+  * **Strong situations** (rigid scripts, heavy rules) squeeze out personality differences; **weak situations** (high autonomy) let traits show, creating bigger performance gaps between people.
+  * *PM flaw*: TAT treats performance as a fixed personality-to-job match, leaving little room for **learning and improvement**.
+* **Two Active Improvement Routes** *(building on Theory of Work Adjustment in C2; Dawis & Lofquist, 1984; Woods et al., 2019)*: When an employee's skills **misfit** job demands, positive change comes from two levers:
+  1. **Change the job**: e.g. **job crafting** (Rudolph et al., 2017; see C4) or job redesign.
+  2. **Develop the person**: training, coaching, and targeted skill-building.
 
 * * *
 
 # 3. MEASURING JOB PERFORMANCE
 
-*   **Performance Measurement** *(Tannenbaum, 2006)*: collecting judgements, ratings, perceptions, or objective data on individuals, teams, or units to guide decisions (selection validation, training, promotion). Addressing the **criterion problem** (Dalal, 2005; see C5) requires defining *what* performance is and *how* to measure it.
+**Performance measurement** *(Tannenbaum, 2006)* gathers objective numbers or ratings to guide promotion, training, and selection validation (tackling the **criterion problem**, see C5).
 
-### 3.1 Objective vs. behavioural measures
+### 3.1 Objective vs. Behavioural Measures
+* **Objective metrics**: Direct output counts (*sales revenue, units built, error rates*) plus **proxy measures** (*absence, lateness, safety record*), which are poor substitutes for real job quality.
+* **Why objective numbers alone fail (two big critiques)**:
+  1. **Hidden subjectivity (Campbell, 1990)**: Choosing *what* counts as "good enough" (e.g. is 95% accuracy good or bad?) is still a subjective human judgement.
+  2. **Contamination & zero coaching value (Motowidlo et al., 1997)**: Numbers get polluted by factors beyond the worker's control (e.g. a boom economy makes lazy salespeople look great!) and never tell you *what behaviour* to fix. Fair appraisal must measure **work behaviour**.
 
-*   **Objective measures**: core output metrics (*sales figures, service duration, utilization, results, production volume, quality/defects*) and **proxy measures** (*absence, safety record, tardiness*), which are poor substitutes for direct job data.
-*   **Two key critiques of objective measures**:
-    1.  **Hidden subjectivity (Campbell, 1990)**: deciding what constitutes "acceptable" vs. "unacceptable" objective output is itself a subjective managerial judgement.
-    2.  **Contamination & lack of diagnostic value (Motowidlo, Borman, & Schmitt, 1997)**: outcomes are heavily affected by factors outside employee control (e.g. market buoyancy, poor product design, co-worker support) and fail to explain *why* performance differs. Fair measurement must focus on **work behaviour**.
+### 3.2 Multidimensional Models of Job Performance
+A single "overall score (1-5)" is easily wrecked by halo/horns bias (Viswesvaran et al., 2005; see C3/C5) and tells staff nothing useful. Work psychology splits performance into **three core domains**:
 
-### 3.2 Multidimensional models of job performance
+```text
+                +-------------------------------------------------------+
+                |                 TOTAL JOB PERFORMANCE                 |
+                +-------------------------------------------------------+
+                  /                         |                         \
+                 v                          v                          v
+      [1. TASK PERFORMANCE]     [2. OCB / CONTEXTUAL]       [3. COUNTERPRODUCTIVE (CWB)]
+      Core technical duties     Prosocial support of team   Harmful acts (theft, bullying,
+      & servicing the core      & firm (see C2)             loafing, absence, sabotage)
+      - Job-specific &          - Organ (1988): 5 facets    - Viswesvaran & Ones (2000)
+        non-job-specific        - OCB-I (people) vs.        - NOT just the opposite of OCB!
+        (Campbell, 1990)          OCB-O (organization)        Correlation is only r = -0.32
+                                  (Williams & Anderson)       (Dalal, 2005): a worker can
+                                - 3-factor (Box 7.1):         help colleagues AND still
+                                  Personal, Org Support,      steal office supplies!
+                                  Conscientious Initiative
+```
 
-Single global ratings suffer from bias (e.g. halo/horns; Viswesvaran, Schmidt, & Ones, 2005; see C3/C5) and give zero diagnostic detail. Multidimensional models cluster behaviours into three broad domains:
+* *Details to know for OCB*: Organ's (1988) 5 facets = *altruism, courtesy, conscientiousness, sportsmanship, civic virtue*; later revised so OCB does not have to sit strictly outside formal job descriptions (Organ, 1997). 3-factor model = Coleman & Borman (2000) / Hanson & Borman (2006).
 
-| Domain | Core Definition & Sub-Dimensions | Key Evidence & Distinctions |
+### 3.3 The Competency Approach in PM
+*(Competency basics are covered in C5; below is how PM deploys them.)*
+* Built with a clear label, definition, and positive/negative **behavioural indicators** across skill levels (Figure 7.3).
+* **Value vs. Critique**: Delivers **horizontal integration** (linking selection, training, appraisal) and **vertical integration** (linking staff to business strategy; Soderquist et al., 2010), **but** lacks one standard academic format (a *"conceptual muddle"*; Voskuijl & Evers, 2008).
+* **Universal vs. Strategic Competencies**:
+  * *Universal models*: **Bartram's (2005) 'Great Eight'** (Box 7.4: *Leading & deciding, Supporting & cooperating, Interacting & presenting, Analyzing & interpreting, Creating & conceptualizing, Organizing & executing, Adapting & coping, Enterprising & performing*) and **Tett et al.'s (2000) 53 managerial competencies** across 9 domains (Box 7.5).
+  * *Strategic/Contextual models*: Tailored specifically to one company's strategy and industry, avoiding generic irrelevance.
+
+### 3.4 Appraisal Methods & Reliability Evidence
+| Method | How It Works (Plain English) | Pros & Cons |
 | --- | --- | --- |
-| **Task Performance** *(Borman & Motowidlo, 1997; Motowidlo et al., 1997)* | Activities directly supporting the **technical core**: (1) converting raw materials into goods/services; (2) maintaining/servicing the core (supervising, planning, distributing). **Campbell (1990) Project A**: *job-specific* (core role) vs. *non-job-specific* (cross-role projects) task proficiency. | Job-specific; defined via job analysis (see C5). |
-| **OCB / Contextual Performance** *(Organ, 1988, 1997; Borman & Motowidlo, 1993)* | Supports the organizational, social, and psychological environment (see C2). **Organ (1988)**: 5 dimensions (*altruism, courtesy, conscientiousness, sportsmanship, civic virtue*). **Williams & Anderson (1991)**: *OCB-I* (individuals) vs. *OCB-O* (organization). **Coleman & Borman (2000) / Hanson & Borman (2006) (Box 7.1)**: *Personal Support*, *Organizational Support*, *Conscientious Initiative*. | Desirable across all jobs; later models recognize OCB need not sit outside formal role expectations (Organ, 1997). |
-| **Counterproductive Work Behaviour (CWB)** *(Viswesvaran & Ones, 2000; Box 7.2)* | Behaviours damaging individuals, productivity, or the organization: property damage/theft, substance abuse, violence/bullying, lateness/absenteeism/social loafing/turnover. | **Dalal (2005)** meta-analysis: OCB-CWB $r = -0.32$, proving they are **separate, related constructs**, not polar opposites (Kelloway et al., 2002). |
+| **Graphic / Likert / Comparative scales** | Rating vague traits ("Teamwork: 1-5") or ranking staff | Fast, but prone to halo/leniency bias; behavioural survey items help (Williams & Anderson, 1991). |
+| **Forced distributions** | Forces managers into fixed quotas (e.g. GE's bottom 10% fired; Aguinis, 2009) | Kills upward leniency skew, **but** hated by staff and clashes with objective behavioural ratings. |
+| **BARS** *(Behaviourally Anchored Rating Scales)* | Replaces vague numbers with concrete behavioural examples at each level (Box 7.8) | Shifts manager from *judge* to *observer*, boosting clarity and fairness. |
+| **BOS** *(Behavioural Observation Scales)* | Rates how *frequently* specific effective behaviours occurred ("Never" to "Always") | Very concrete for coaching; easier to track observable habits. |
+| **MBO (Results-based)** | Scores whether individual targets were met | Clear goal link, **but** hard to compare two workers fairly (Fletcher, 2008) and ignores luck/constraints. |
+| **Competency-based** | Rates clustered behaviours linked to strategic competencies | Excellent for employee development and strategic alignment. |
 
-### 3.3 The competency approach to performance measurement
+* *Other bias fixes (Fletcher, 2008)*: **Rater training** (spotting biases, see C3/C5) and using **multiple raters**.
 
-*   **Competency architecture in PM** *(competency basics covered in C5; Soderquist et al., 2010)*: operationalized with a label, definition, and positive/negative **behavioural indicators** across proficiency levels (Figure 7.3). Enables **horizontal integration** (aligning selection, development, PM) and **vertical integration** (embedding strategy into individual standards), though criticized as a "conceptual muddle" lacking a standardized format (Voskuijl & Evers, 2008).
-*   **Universal vs. Strategic/Contextual approaches**:
-    *   *Universal*: **Bartram's (2005) 'Great Eight'** competencies (Box 7.4: *Leading & deciding, Supporting & cooperating, Interacting & presenting, Analyzing & interpreting, Creating & conceptualizing, Organizing & executing, Adapting & coping, Enterprising & performing*); **Tett et al. (2000)** hyperdimensional taxonomy of **53 managerial competencies** across 9 areas (Box 7.5).
-    *   *Strategic/Contextual*: builds bespoke competencies from business strategy and sector context, avoiding the utility loss of decontextualized universal models.
-
-### 3.4 Appraisal methods, bias reduction and reliability
-
-*   **Basic rating scales (Box 7.6-7.7)**: verbally anchored Likert, unanchored Likert, graphic, and comparative scales; behavioural survey items (e.g. Williams & Anderson, 1991) improve clarity over vague labels like "Teamworking".
-*   **Reducing subjective bias (Fletcher, 2008)**:
-    *   **Rater training**: builds awareness to challenge cognitive biases (see C3/C5).
-    *   **Forced distributions**: counters upward leniency skew (reluctance to rate staff "average" or negative) by mandating fixed quotas (e.g. GE's bottom 10% exit policy; Aguinis, 2009); perceived negatively and contradicts behavioural evaluation.
-    *   **Multiple raters**: dilutes single-rater idiosyncrasy via multiple supervisors or 360-degree sources.
-    *   **Behavioural scales (Box 7.8)**: shift rater role from *judge* to *observer*: **BARS** (Behaviourally Anchored Rating Scales: specific behavioural anchors per effectiveness level) vs. **BOS** (Behavioural Observation Scales: frequency of specific behaviours).
-*   **Results-based appraisal (MBO)**: judges goal attainment/outcomes; severely limited because lack of numerical ratings impedes **cross-employee comparison** (Fletcher, 2008) and ignores contextual constraints.
-*   **Competency-based appraisal**: rates clustered behaviours against strategic dimensions; strong for development and strategy alignment.
-*   **Reliability of Performance Assessments (Box 7.9)**:
-    *   **Interrater reliability** *(Viswesvaran, Ones, & Schmidt, 1996)*: modest overall (**0.52 supervisors, 0.42 peers**); highest for *Quality, Productivity, Admin* and lowest for *Communication, Interpersonal* due to **observability** (Borman, 1979). Most adequate reliability index for cross-rater comparability.
-    *   **Internal consistency ($\alpha$)**: high (**0.86 supervisors, 0.85 peers**), **but inflated by halo** (~30% for supervisors, ~60% for peers; Viswesvaran et al., 2005), showing supervisors differentiate dimensions better than peers.
-    *   **Test-retest reliability (Sturman, Cheramie, & Cashen, 2005)**: acceptable short-term, but drops substantially over **1 year or more** (confounded by genuine performance change) $\rightarrow$ assessments must be conducted **regularly**.
+##### HOW RELIABLE ARE PERFORMANCE RATINGS? (Box 7.9 Visualized)
+```text
+Reliability Benchmark (0.00 to 1.00):
+Supervisor Interrater Reliability  [##########          ] 0.52  (Modest! Best for high-visibility tasks like Quality;
+Peer Interrater Reliability        [########            ] 0.42   lowest for Interpersonal/Communication; Borman, 1979)
+Supervisor Internal Consistency a  [#################   ] 0.86* (*INFLATED ~30% by HALO bias! Viswesvaran et al., 2005)
+Peer Internal Consistency a        [#################   ] 0.85* (*INFLATED ~60% by HALO bias! Bosses separate traits better)
+```
+* **Test-retest reliability (Sturman et al., 2005)**: Fine over short gaps, **but drops sharply after 1+ year** (because real performance changes) $\rightarrow$ reviews must happen **regularly**, not once a year!
 
 * * *
 
-# 4. PERFORMANCE FEEDBACK AND MULTI-SOURCE (360-DEGREE) FEEDBACK
+# 4. PERFORMANCE FEEDBACK & 360-DEGREE FEEDBACK
 
-### 4.1 Feedback mechanisms and effectiveness
+### 4.1 What Makes Feedback Help vs. Hurt?
+* **Effective Feedback Checklist (Aguinis, 2009; Box 7.10)**: Timely, frequent, specific, verifiable (facts not rumours), private, consistent tone, explains consequences, describes *before* evaluating, frames performance continuously (not good/bad), spots patterns (not one-off slips), targets **behaviour not the person**, and pairs manager advice with employee ideas.
+* **Feedback Intervention Theory (FIT) (Kluger & DeNisi, 1996)**: Bad feedback is **worse than no feedback at all** (it actively lowers performance!).
+  * **Task/behaviour focus** (*"Trying this new opening line could double bookings"*) $\rightarrow$ **Improves performance**.
+  * **Ego/person focus** (*"You're ranked bottom in the team, why aren't you trying harder?"*) $\rightarrow$ Triggers anxiety/self-defence $\rightarrow$ **Harms performance**.
+* **Kinicki et al. (2004) Feedback Model (Figure 7.4; from Ilgen et al., 1979)**:
+  `Feedback-Rich Climate + Credible Source` $\rightarrow$ `Perceived Accuracy` $\rightarrow$ `Desire to Respond` $\rightarrow$ `Intended Response` $\rightarrow$ `Performance` *(parallels TPB, see C3)*.
+  * *Exam insight:* Employees naturally believe positive feedback is "accurate" and dismiss negative feedback (Brett & Atwater, 2001). Giving negative feedback inside an ongoing, supportive **feedback-rich climate** makes people actually trust and use it.
 
-*   **Effective Feedback Characteristics (Aguinis, 2009; Box 7.10)**: *timely, frequent, specific, verifiable* (evidence not rumour), *consistent tone, private, explains consequences, description before evaluation, continuous framing* (not binary good/bad), *identifies patterns* (not isolated slips), *expresses confidence in the employee* (targets behaviour not person), and pairs *managerial advice with employee idea generation*.
-*   **Feedback Intervention Theory (Kluger & DeNisi, 1996)**: poorly delivered feedback is worse than none (can **impair** performance). Feedback improves performance when it directs attention to **task/behaviour** (challenging work assumptions), but harms performance when **personal/ego-focused** (e.g. peer comparisons triggering self-defence); moderated by personality and situation.
-*   **Kinicki et al. (2004) Feedback Model (Figure 7.4; adapted from Ilgen, Fisher, & Taylor, 1979)**:
-    `Feedback-Rich Environment (specific, frequent, positive) + Source Credibility` $\rightarrow$ `Perceived Accuracy` $\rightarrow$ `Desire to Respond` *(also directly boosted by `Source Credibility`)* $\rightarrow$ `Intended Response` $\rightarrow$ `Performance` *(modest intention-behaviour link; parallels TPB, see C3)*.
-    *   *Negative feedback challenge*: employees judge positive feedback as more accurate than negative (Brett & Atwater, 2001); embedding negative feedback in a feedback-rich climate raises perceived accuracy.
-
-### 4.2 Multi-source (360-degree) feedback
-
-*   **Design & components (Fletcher, 2001, 2008)**: combines ratings from supervisors, peers, subordinates, clients, and self via behavioural surveys; requires **rater anonymity** (vital for subordinates) and reporting both **averages and cross-source dispersion**.
-*   **Measurement equivalence & convergence**: different sources generally conceptualize constructs similarly (Facteau & Craig, 2001; Maurer et al., 1998), though supervisor-peer convergence varies across dimensions (Viswesvaran et al., 2002). **Self-other convergence is lower than other-other** (Conway & Huffcutt, 1997) due to personality-driven self-leniency or harshness (Goffin & Anderson, 2007).
-*   **Development vs. formal appraisal dilemma (Fletcher, 2008)**: empowers subordinates and broadens evidence, **but** tying 360-ratings to pay/status compromises candour, lowers subordinate rating utility (Greguras et al., 2003), invites political gaming, and triggers defensiveness.
-*   **Empirical impact & Smither, London, & Reilly (2005) Model (Figure 7.5)**: longitudinal meta-analysis found only **small** performance gains (largest in subordinate ratings). Improvement depends on context and dispositions:
-    `Feedback Characteristics` $\rightarrow$ `Initial Reaction` $\rightarrow$ `Goal Setting` $\rightarrow$ `Taking Action` $\rightarrow$ `Performance Improvement`, moderated by `Feedback Orientation & Personality` and `Beliefs about Change / Perceived Need for Change`.
+### 4.2 Multi-Source (360-Degree) Feedback
+* **What it is (Fletcher, 2001, 2008)**: Anonymous behavioural feedback gathered from **bosses, peers, subordinates, clients, and self**, reporting both averages and spread across groups.
+* **Key findings**:
+  * Different groups mostly interpret rating items similarly (**measurement equivalence**; Facteau & Craig, 2001), **but self-ratings disagree with others far more than others disagree with each other** (Conway & Huffcutt, 1997) due to self-leniency or harshness (Goffin & Anderson, 2007).
+  * **The Appraisal vs. Development Dilemma (Fletcher, 2008)**: Fantastic for personal growth, **but tying 360 scores to pay/promotion ruins honesty** (subordinates become afraid to be candid, lowering rating accuracy; Greguras et al., 2003) and triggers office politics.
+  * **Does 360 actually boost performance? (Smither, London, & Reilly, 2005; Figure 7.5)**: Meta-analysis found only **small** improvements (biggest in subordinate ratings). Gains happen only when `Feedback` $\rightarrow$ `Positive Reaction` $\rightarrow$ `Goal Setting` $\rightarrow$ `Action` $\rightarrow$ `Improvement`, moderated by *personality, feedback orientation,* and *believing change is needed and possible*.
 
 * * *
 
-# 5. CRITICAL, INTEGRATIVE AND ORGANIZATIONAL PERSPECTIVES
+# 5. CRITICAL PERSPECTIVES & ORGANIZATIONAL PM MODELS
 
-### 5.1 Critical perspectives on traditional appraisal
+### 5.1 Should We Abolish Annual Ratings? (Pulakos, Mueller-Hanson, & Arad, 2019; Adler et al., 2016)
+* **The critique**: Chasing one "true" annual performance score is a myth. Every boss-employee pair is unique, raters see different slices of work, and humans cannot reliably make tiny 1-to-5 distinctions.
+* **The modern fix**: Scrap annual numerical ratings in favour of **continuous goal check-ins and developmental coaching**, **separated from pay decisions**, turning managers from *judges* into *coaches*.
 
-*   **Pulakos, Mueller-Hanson, & Arad (2019); Adler et al. (2016)**: argue traditional annualized performance ratings are fundamentally flawed. Searching for a single "true" rating is futile because unique leader-follower relationships expose raters to different performance slices, and human raters cannot make finely nuanced judgements.
-*   **Proposed alternative**: replace annual ratings with **continuous goal-setting, review, and developmental feedback**, **decoupled from pay/reward reviews**, shifting managers from *evaluators* to *coaches and facilitators*.
+### 5.2 Whole-Organization PM Systems
+Connecting individual performance to company-wide profits is notoriously tough (DeNisi & Smith, 2014). Three proven macro systems bridge the gap:
 
-### 5.2 Integrative and organizational models
+1. **ProMES (Productivity Measurement and Enhancement System) (Pritchard et al., 2008)**:
+   * A **6-step participative team system** built on expectancy and goal-setting: (1) form a staff design team -> (2) agree unit objectives & verifiable metrics -> (3) set effectiveness curves -> (4) measure performance -> (5) give written team feedback -> (6) hold continuous-improvement problem-solving meetings.
+   * *Jaw-dropping evidence*: Meta-analysis of 83 studies showed huge productivity gains of **+1.44 SD**! Also turns vague green/CSR slogans into concrete team resource-saving metrics.
+2. **High-Performance Work Systems (HPWS) (Datta et al., 2005; Combs et al., 2006)**:
+   * Bundling PM together with selective hiring, training, and involvement drives competitive advantage. **Aryee et al. (2012, 2016)** proved HPWS lifts financial/market results via an **empowerment climate** and **service orientation**.
+3. **Diversity and Equality Management Systems (DEMS) (Armstrong et al., 2010)**:
+   * Diversity training plus monitoring fairness in hiring, pay, and promotions predicts **higher productivity, higher innovation, and lower turnover** *even over and above HPWS*!
+4. **Four Principles of Positive PM**: Treat PM as wider than appraisal; pair gaps with training/development; involve employees in building metrics (like ProMES); foster honest, non-judgemental ongoing communication.
 
-Bridging the elusive link between individual and firm-level performance (DeNisi & Smith, 2014) requires macro, systems-based approaches:
-
-*   **ProMES (Productivity Measurement and Enhancement System)** *(Pritchard et al., 2008)*: integrative unit-level system embedding expectancy and goal-setting theory into 6 participative steps: (1) form design team $\rightarrow$ (2) agree unit objectives & verifiable indicators $\rightarrow$ (3) set effectiveness standards $\rightarrow$ (4) measure & translate to effectiveness data $\rightarrow$ (5) written feedback to all unit members $\rightarrow$ (6) continuous-improvement meetings.
-    *   *Evidence*: meta-analysis of 83 studies found massive unit productivity gains of **+1.44 SD** post-feedback.
-    *   *Sustainability application*: translates vague corporate CSR/environmental statements into concrete team resource-efficiency indicators.
-*   **High-Performance Work Systems (HPWS)** *(Datta, Guthrie, & Wright, 2005; Combs et al., 2006)*: integrated HR bundles (including PM) enhancing skills, commitment, and sustainable competitive advantage. **Aryee et al. (2012, 2016)** showed HPWS improves firm/market performance and individual behaviour via **empowerment climate** and **unit service orientation**.
-*   **Diversity and Equality Management Systems (DEMS)** *(Armstrong et al., 2010)*: diversity training, strategic integration, and demographic monitoring of recruitment/pay/promotion predict higher **objective productivity, innovation, and lower turnover** *even after controlling for HPWS*.
-*   **Four principles of Positive Performance Management**: (1) treat PM as broader than appraisal (integrate with L&D/HPWS); (2) embed learning/development to close gaps; (3) involve staff in designing indicators and problem-solving (as in ProMES); (4) build regular, honest, non-judgemental communication climates to reduce defensiveness and upward rating skew.
-
-*   **Core synthesis:** Effective performance management aligns strategic goals with behavioural measurement, developmental feedback, and continuous coaching, achieving durable organizational impact when embedded within participative systems like ProMES, HPWS, and DEMS.
+* **Core Synthesis:** Traditional once-a-year rating forms suffer from contamination, halo bias, and defensiveness. High-impact PM uses behavioural measurement, task-focused continuous coaching, and participative macro systems (ProMES, HPWS, DEMS) that link people's growth directly to organizational strategy.

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Work & Organizational Psychology | Calm Exam Study Hub</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Left Sidebar -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-eyebrow">Woods &amp; West (3rd Ed.)</div>
+        <h1>Work Psychology Study Hub</h1>
+        <p>Clear, academic, step-by-step exam prep</p>
+      </div>
+
+      <div class="readiness-card">
+        <div class="readiness-top">
+          <span>Overall Mastery</span>
+          <span id="overall-pct">0%</span>
+        </div>
+        <div class="progress-track">
+          <div id="overall-fill" class="progress-fill" style="width: 0%"></div>
+        </div>
+        <div id="overall-count" style="font-size: 12px; color: var(--text-muted); margin-top: 6px;">
+          0 of 0 topics marked understood
+        </div>
+      </div>
+
+      <div class="nav-section-label">Exam Chapters</div>
+      <div id="chapter-nav" class="chapter-list"></div>
+
+      <div class="sidebar-footer">
+        <button id="btn-dictionary" class="btn" style="width: 100%; justify-content: center;">
+          Hard Words Dictionary
+        </button>
+        <button id="btn-map" class="btn" style="width: 100%; justify-content: center;">
+          How Chapters Connect
+        </button>
+        <button id="btn-reset-progress" class="btn" style="width: 100%; justify-content: center; font-size: 12px; color: var(--text-muted);">
+          Reset Saved Progress
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Study Area -->
+    <main class="main-content">
+      <header class="topbar">
+        <div class="mode-tabs" role="tablist">
+          <button class="mode-tab active" data-mode="learn">Guided Notes</button>
+          <button class="mode-tab" data-mode="visuals">Interactive Visuals</button>
+          <button class="mode-tab" data-mode="flashcards">Flashcards</button>
+          <button class="mode-tab" data-mode="quiz">Calm Quiz</button>
+        </div>
+        <div class="topbar-actions">
+          <button id="btn-focus" class="btn" title="Show one topic card at a time so you never feel overwhelmed">
+            1-at-a-Time Mode
+          </button>
+          <button id="btn-breathe" class="btn btn-sage" title="Take a 60-second calm reset">
+            Calm Reset
+          </button>
+          <button id="btn-theme" class="btn" title="Toggle light/dark mode">
+            Dark Mode
+          </button>
+        </div>
+      </header>
+
+      <div id="content-wrap" class="content-wrap"></div>
+    </main>
+  </div>
+
+  <!-- Hard-Word Tooltip Popup -->
+  <div id="tooltip-pop" class="tooltip-pop" role="dialog" aria-live="polite">
+    <div class="tooltip-pop-title">
+      <span id="tooltip-term"></span>
+      <button id="tooltip-close" style="border:none;background:transparent;cursor:pointer;font-weight:700;color:var(--text-muted);">x</button>
+    </div>
+    <div id="tooltip-body"></div>
+  </div>
+
+  <!-- Calm Breathing Modal -->
+  <div id="breath-backdrop" class="modal-backdrop">
+    <div class="breath-modal">
+      <div class="hero-tag">60-Second Reset</div>
+      <h3 style="margin: 4px 0 6px; font-family: var(--font-serif);">Slow Down &amp; Reset</h3>
+      <p style="margin: 0; font-size: 13.5px; color: var(--text-muted);">
+        You do not need to memorize everything in one minute. Follow the circle: breathe in for 4s, hold 4s, breathe out slowly for 6s.
+      </p>
+      <div id="breath-circle" class="breath-circle">Ready</div>
+      <div id="breath-sub" style="font-size: 13px; color: var(--text-muted); margin-bottom: 16px;">
+        Click Start when ready
+      </div>
+      <div style="display:flex; gap:10px; justify-content:center;">
+        <button id="breath-start" class="btn btn-primary">Start Breathing</button>
+        <button id="breath-close" class="btn">Back to Studying</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="diagrams.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

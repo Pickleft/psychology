@@ -71,7 +71,7 @@ We learned two new things within this takeaway: Two particularly important conce
 - **Self-efficacy** is your belief in your ability to execute the actions needed to succeed in a specific task or situation.  
     These two concepts are within the **Social learning theory (also called social cognition)**. Both **Developed by psychologist Albert Bandura**.
 
-![brave_RNj8cECfkn.png](_resources/brave_RNj8cECfkn.png)
+![brave_RNj8cECfkn.png](../_resources/brave_RNj8cECfkn.png)
 
 # 2\. IMPACT OF PERSONALITY TRAITS WITHIN A WORKPLACE
 
@@ -122,7 +122,7 @@ We learned two new things within this takeaway: Two particularly important conce
 - **Openness/Intellect** $\rightarrow$ *Openness* & *Intellect*
     
 
-![brave_7YuL7qCqKG.png](_resources/brave_7YuL7qCqKG.png)
+![brave_7YuL7qCqKG.png](../_resources/brave_7YuL7qCqKG.png)
 
 ##### Inductive vs. Deductive Personality Models
 
@@ -136,7 +136,7 @@ We learned two new things within this takeaway: Two particularly important conce
 - **(The 26-Facet Model)**: Out of the 45 possible facets in the Personality Periodic Table, frequently used personality tests effectively measured **only 26**. Box 2.3 lists those 26 commonly  
     measured traits (e.g., *Gregariousness*, *Affiliation*, *Leadership \[Control & Boldness\]*, *Work Pace*, *Warmth*, *Dutifulness*, *Industriousness*, *Orderliness*, *Stability*, *Emotional Control*, *Intellect*, *Ingenuity/Creativity*, *Critical Enquiry*).
 
-![brave_HN7yh1bBXh.png](_resources/brave_HN7yh1bBXh.png)
+![brave_HN7yh1bBXh.png](../_resources/brave_HN7yh1bBXh.png)
 
 ##### NOTE / CRITICISM & EXAM IMPLICATIONS:
 
@@ -244,7 +244,7 @@ We learned two new things within this takeaway: Two particularly important conce
 * **Incremental validity critique:** Despite commercial popularity in leadership selection, meta-analytic evidence indicates that EI's apparent correlation with job performance drops to **near zero** once **$g$** and the **Big Five** are statistically controlled (Joseph et al., 2015), compounded by weak psychometric standards in many commercial EI instruments.
 * **Core synthesis:** Until EI demonstrates consistent incremental validity beyond cognitive ability and established personality traits, its standalone utility in organizational assessment remains limited.
 
-  ![brave_MejhgzQ5uT.png](_resources/brave_MejhgzQ5uT.png)
+  ![brave_MejhgzQ5uT.png](../_resources/brave_MejhgzQ5uT.png)
 
 
 ##### Cognitive ability at work & interplay with personality
